@@ -22,8 +22,8 @@ after(async () => {
   await navegador?.close();
 });
 
-test('o botão "Falar no WhatsApp" abre a conversa com a loja e a mensagem já digitada', async () => {
-  const botao = page.getByRole('link', { name: 'Falar no WhatsApp' });
+test('o botão "Fale conosco" abre a conversa com a loja e a mensagem já digitada', async () => {
+  const botao = page.getByRole('link', { name: 'Fale conosco' });
   assert.equal(
     await botao.getAttribute('href'),
     'https://wa.me/5581982675754?text=Ol%C3%A1!%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20fazer%20um%20pedido.'
@@ -42,12 +42,12 @@ test('mostra, de cima para baixo, o logo carregado, a frase e o botão', async (
   const topo = async (locator) => (await locator.boundingBox()).y;
   const yLogo = await topo(logo);
   const yFrase = await topo(page.getByText('Peça seus medicamentos pelo WhatsApp'));
-  const yBotao = await topo(page.getByRole('link', { name: 'Falar no WhatsApp' }));
+  const yBotao = await topo(page.getByRole('link', { name: 'Fale conosco' }));
   assert.ok(yLogo < yFrase && yFrase < yBotao, `ordem errada: logo ${yLogo}, frase ${yFrase}, botão ${yBotao}`);
 });
 
 test('o botão é vermelho com texto branco, da cor da marca', async () => {
-  const estilo = await page.getByRole('link', { name: 'Falar no WhatsApp' }).evaluate((a) => {
+  const estilo = await page.getByRole('link', { name: 'Fale conosco' }).evaluate((a) => {
     const s = getComputedStyle(a);
     return { fundo: s.backgroundColor, texto: s.color };
   });
@@ -56,7 +56,7 @@ test('o botão é vermelho com texto branco, da cor da marca', async () => {
 });
 
 test('o botão tem ícone do WhatsApp e cabe na tela do celular', async () => {
-  const botao = page.getByRole('link', { name: 'Falar no WhatsApp' });
+  const botao = page.getByRole('link', { name: 'Fale conosco' });
   assert.ok(await botao.locator('svg').count() === 1, 'falta o ícone do WhatsApp');
   const caixa = await botao.boundingBox();
   const largura = page.viewportSize().width;
