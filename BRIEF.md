@@ -2,6 +2,17 @@
 
 Briefing para o agente que vai construir e publicar a página. Todas as decisões abaixo foram tomadas com a Clara Torres em 17/12/2026. Não reabra decisões já fechadas; se algo não estiver coberto aqui, escolha o mais simples e diga o que escolheu.
 
+## Tasks e contextos (pasta `task/`)
+
+As tarefas novas e o contexto de cada uma ficam na pasta `task/`, na raiz do repositório, um arquivo `.md` por tarefa. Antes de começar qualquer trabalho:
+
+1. Leia este BRIEF (decisões gerais do projeto).
+2. Liste a pasta `task/` e leia o arquivo da tarefa que te pediram. Se ninguém disse qual, pergunte antes de escolher.
+3. Siga o arquivo da tarefa. Onde ele contradiz este BRIEF, vale o arquivo da tarefa, por ser mais recente.
+
+Tarefas atuais:
+- `task/botao-mercado-livre.md`: botão "Comprar no Mercado Livre" abaixo do "Fale conosco".
+
 ## Objetivo
 
 Uma página de links, estilo "link na bio", para colocar na bio do Instagram da Farmácia Torres. Por enquanto ela tem **um único botão**, que leva ao WhatsApp da loja. No futuro vai crescer para uma landing page completa (serviços, horários, fotos), então o código deve ser fácil de ampliar.
