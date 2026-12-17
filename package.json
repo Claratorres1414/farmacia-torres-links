@@ -1,0 +1,11 @@
+{
+  "name": "farmacia-torres-links",
+  "private": true,
+  "description": "Página de links da Farmácia Torres (bio do Instagram). HTML e CSS puros, sem build.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
