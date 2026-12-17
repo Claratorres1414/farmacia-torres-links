@@ -4,14 +4,16 @@ Briefing para o agente que vai construir e publicar a página. Todas as decisõe
 
 ## Tasks e contextos (pasta `task/`)
 
-As tarefas novas e o contexto de cada uma ficam na pasta `task/`, na raiz do repositório, um arquivo `.md` por tarefa. Antes de começar qualquer trabalho:
+As tarefas ficam na pasta `task/`, na raiz do repositório, em duas subpastas, com um arquivo `.md` por tarefa:
+
+- `task/TODO/`: tarefas a serem executadas.
+- `task/DONE/`: tarefas já executadas. Use como referência de contexto quando precisar entender o histórico de uma tarefa passada.
+
+Antes de começar qualquer trabalho:
 
 1. Leia este BRIEF (decisões gerais do projeto).
-2. Liste a pasta `task/` e leia o arquivo da tarefa que te pediram. Se ninguém disse qual, pergunte antes de escolher.
+2. Liste a pasta `task/TODO/` e leia o arquivo da tarefa que te pediram. Se ninguém disse qual, pergunte antes de escolher. Ao concluir a tarefa, mova o arquivo para `task/DONE/`.
 3. Siga o arquivo da tarefa. Onde ele contradiz este BRIEF, vale o arquivo da tarefa, por ser mais recente.
-
-Tarefas atuais:
-- `task/botao-mercado-livre.md`: botão "Comprar no Mercado Livre" abaixo do "Fale conosco".
 
 ## Objetivo
 
