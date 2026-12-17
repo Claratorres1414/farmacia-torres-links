@@ -2,6 +2,7 @@
 // com tela de celular e verificamos o que aparece e para onde o botão leva.
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
 const path = require('node:path');
 const { chromium, devices } = require('playwright');
 
@@ -66,4 +67,10 @@ test('a página traz imagem de prévia (Open Graph) para compartilhar', async ()
   const og = (prop) => page.locator(`meta[property="${prop}"]`).getAttribute('content');
   assert.equal(await og('og:title'), 'Farmácia Torres');
   assert.match(await og('og:image'), /assets\/og\.png$/);
+});
+
+test('tem ícone para a tela inicial do iPhone (apple-touch-icon)', async () => {
+  const href = await page.locator('link[rel="apple-touch-icon"]').getAttribute('href');
+  assert.equal(href, 'assets/apple-touch-icon.png');
+  assert.ok(fs.existsSync(path.resolve(__dirname, '..', href)), 'o arquivo do ícone não existe');
 });
