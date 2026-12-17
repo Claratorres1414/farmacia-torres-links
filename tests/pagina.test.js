@@ -74,3 +74,10 @@ test('tem ícone para a tela inicial do iPhone (apple-touch-icon)', async () => 
   assert.equal(href, 'assets/apple-touch-icon.png');
   assert.ok(fs.existsSync(path.resolve(__dirname, '..', href)), 'o arquivo do ícone não existe');
 });
+
+test('o logo tem fundo transparente e a figura no vermelho da marca', () => {
+  const svg = fs.readFileSync(path.resolve(__dirname, '..', 'assets', 'logo.svg'), 'utf8');
+  const cores = new Set([...svg.matchAll(/fill="([^"]+)"/g)].map((m) => m[1].toUpperCase()));
+  assert.deepEqual([...cores], ['#ED1C24'], `cores encontradas no logo: ${[...cores].join(', ')}`);
+  assert.doesNotMatch(svg, /<rect\b/, 'o logo não deve ter retângulo de fundo');
+});
