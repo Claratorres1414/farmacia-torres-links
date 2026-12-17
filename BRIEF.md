@@ -13,7 +13,7 @@ Uma página de links, estilo "link na bio", para colocar na bio do Instagram da 
 - **Conteúdo, de cima para baixo:**
   1. Logo da Farmácia Torres (`assets/logo.pdf`, vetor do CorelDRAW: quadrado vermelho com cálice e ramos de louro em branco e o texto "FARMÁCIA TORRES"). Converta para SVG (preferível) ou PNG nítido. O PDF é A4 paisagem com margens brancas: recorte só o quadrado vermelho.
   2. Frase: **"Peça seus medicamentos pelo WhatsApp"**
-  3. Botão: **"Falar no WhatsApp"**, com o ícone do WhatsApp.
+  3. Botão: **"Fale conosco"**, com o ícone do WhatsApp.
 - **Link do botão:** `https://wa.me/5581982675754?text=` + a mensagem codificada em URL:
   `Olá! Vim pelo Instagram e gostaria de fazer um pedido.`
 - **Fora desta versão:** endereço, horário, rodapé com dados legais, botões de Maps/ligar/avaliações/delivery/Instagram, outras lojas.
